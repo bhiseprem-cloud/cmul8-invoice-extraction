@@ -1,0 +1,16 @@
+{
+  "fields": [
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total_amount",
+    "total_tax"
+  ],
+  "rationale": {
+    "invoice_number": "Primary unique identifier for accounting reconciliation and duplicate prevention.",
+    "invoice_date": "Establishes the billing period and aging schedule.",
+    "due_date": "Required for payment scheduling and tests handling of optional/absent fields.",
+    "total_amount": "Core financial value; tests disambiguation against subtotals and line items.",
+    "total_tax": "Required for tax reporting and tests handling of absent/zero-tax invoices."
+  }
+}

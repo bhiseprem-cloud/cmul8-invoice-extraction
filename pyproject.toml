@@ -1,0 +1,25 @@
+[project]
+name = "cmul8-invoice-extraction"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Prem Bhise", email = "bhiseprem456@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "imagehash>=5.0.3",
+    "jsonschema>=4.26.0",
+    "pillow>=13.0.0",
+    "pydantic>=2.14.4",
+    "pypdfium2>=5.16.0",
+    "requests>=2.34.2",
+    "tqdm>=4.70.2",
+]
+
+[project.scripts]
+cmul8-invoice-extraction = "cmul8_invoice_extraction:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ExtractionRecord",
+  "type": "object",
+  "required": ["id", "filename", "fileurl", "fields"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "filename": { "type": "string", "minLength": 1 },
+    "fileurl": { "type": "string", "minLength": 1 },
+    "fields": {
+      "type": "object",
+      "required": ["invoice_number", "invoice_date", "due_date", "total_amount", "total_tax"],
+      "additionalProperties": false,
+      "properties": {
+        "invoice_number": { "type": ["string", "null"] },
+        "invoice_date": { "type": ["string", "null"] },
+        "due_date": { "type": ["string", "null"] },
+        "total_amount": { "type": ["string", "null"] },
+        "total_tax": { "type": ["string", "null"] }
+      }
+    },
+    "error": { "type": ["string", "null"] }
+  }
+}
