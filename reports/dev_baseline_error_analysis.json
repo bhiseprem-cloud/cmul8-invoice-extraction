@@ -1,0 +1,331 @@
+{
+  "split": "dev",
+  "total_disagreements": 331,
+  "overall_counts": {
+    "wrong_box_value_ok": 30,
+    "fp_absent_gt": 48,
+    "wrong_field_or_rule_miss": 208,
+    "ocr_misread": 44,
+    "ocr_missed_region": 1
+  },
+  "by_field": {
+    "invoice_number": {
+      "wrong_box_value_ok": 11,
+      "wrong_field_or_rule_miss": 77,
+      "ocr_misread": 16,
+      "fp_absent_gt": 2
+    },
+    "invoice_date": {
+      "wrong_field_or_rule_miss": 51,
+      "wrong_box_value_ok": 7,
+      "ocr_misread": 12,
+      "fp_absent_gt": 1,
+      "ocr_missed_region": 1
+    },
+    "due_date": {
+      "wrong_field_or_rule_miss": 16,
+      "fp_absent_gt": 1,
+      "wrong_box_value_ok": 1,
+      "ocr_misread": 1
+    },
+    "total_amount": {
+      "fp_absent_gt": 30,
+      "ocr_misread": 12,
+      "wrong_box_value_ok": 7,
+      "wrong_field_or_rule_miss": 46
+    },
+    "total_tax": {
+      "fp_absent_gt": 14,
+      "wrong_field_or_rule_miss": 18,
+      "wrong_box_value_ok": 4,
+      "ocr_misread": 3
+    }
+  },
+  "sample_examples": {
+    "wrong_box_value_ok": [
+      {
+        "doc_id": "fflw0037",
+        "field": "invoice_number",
+        "raw_type": "value_ok_bad_box",
+        "gt_raw": "309445389",
+        "gt_norm": "309445389",
+        "pred_raw": "309445389",
+        "iou": 0.0,
+        "ocr_at_gt_box": []
+      },
+      {
+        "doc_id": "frvp0060",
+        "field": "invoice_date",
+        "raw_type": "value_ok_bad_box",
+        "gt_raw": "04/15/1993",
+        "gt_norm": "1993-04-15",
+        "pred_raw": "1993-04-15",
+        "iou": 0.4892,
+        "ocr_at_gt_box": []
+      },
+      {
+        "doc_id": "hgcf0145",
+        "field": "total_amount",
+        "raw_type": "value_ok_bad_box",
+        "gt_raw": "350.00",
+        "gt_norm": "350.00",
+        "pred_raw": "350.00",
+        "iou": 0.0,
+        "ocr_at_gt_box": []
+      },
+      {
+        "doc_id": "hgcf0145",
+        "field": "total_tax",
+        "raw_type": "value_ok_bad_box",
+        "gt_raw": ".00",
+        "gt_norm": "0.00",
+        "pred_raw": "0.00",
+        "iou": 0.4144,
+        "ocr_at_gt_box": []
+      },
+      {
+        "doc_id": "hjfp0094",
+        "field": "total_amount",
+        "raw_type": "value_ok_bad_box",
+        "gt_raw": "31,000.00",
+        "gt_norm": "31000.00",
+        "pred_raw": "31000.00",
+        "iou": 0.0,
+        "ocr_at_gt_box": []
+      },
+      {
+        "doc_id": "jlbh0038",
+        "field": "total_tax",
+        "raw_type": "value_ok_bad_box",
+        "gt_raw": "0.00",
+        "gt_norm": "0.00",
+        "pred_raw": "0.00",
+        "iou": 0.4924,
+        "ocr_at_gt_box": []
+      }
+    ],
+    "fp_absent_gt": [
+      {
+        "doc_id": "fflw0037",
+        "field": "total_amount",
+        "raw_type": "false_positive_absent_gt",
+        "gt_raw": null,
+        "gt_norm": null,
+        "pred_raw": "7065.96",
+        "iou": null,
+        "ocr_at_gt_box": []
+      },
+      {
+        "doc_id": "fflw0037",
+        "field": "total_tax",
+        "raw_type": "false_positive_absent_gt",
+        "gt_raw": null,
+        "gt_norm": null,
+        "pred_raw": "1134.00",
+        "iou": null,
+        "ocr_at_gt_box": []
+      },
+      {
+        "doc_id": "fqwm0045",
+        "field": "total_amount",
+        "raw_type": "false_positive_absent_gt",
+        "gt_raw": null,
+        "gt_norm": null,
+        "pred_raw": "212.98",
+        "iou": null,
+        "ocr_at_gt_box": []
+      },
+      {
+        "doc_id": "ggbh0038",
+        "field": "total_amount",
+        "raw_type": "false_positive_absent_gt",
+        "gt_raw": null,
+        "gt_norm": null,
+        "pred_raw": "283.75",
+        "iou": null,
+        "ocr_at_gt_box": []
+      },
+      {
+        "doc_id": "glfm0045",
+        "field": "total_amount",
+        "raw_type": "false_positive_absent_gt",
+        "gt_raw": null,
+        "gt_norm": null,
+        "pred_raw": "230.00",
+        "iou": null,
+        "ocr_at_gt_box": []
+      },
+      {
+        "doc_id": "gmdy0036",
+        "field": "total_amount",
+        "raw_type": "false_positive_absent_gt",
+        "gt_raw": null,
+        "gt_norm": null,
+        "pred_raw": "92.00",
+        "iou": null,
+        "ocr_at_gt_box": []
+      }
+    ],
+    "wrong_field_or_rule_miss": [
+      {
+        "doc_id": "fhkc0141",
+        "field": "invoice_date",
+        "raw_type": "false_negative_missed",
+        "gt_raw": "May 31, 1990",
+        "gt_norm": "1990-05-31",
+        "pred_raw": null,
+        "iou": 0.0,
+        "ocr_at_gt_box": [
+          "May.31, 1990",
+          "Auth.# M-89, Supp 1"
+        ]
+      },
+      {
+        "doc_id": "fjmp0115",
+        "field": "invoice_number",
+        "raw_type": "wrong_value_and_box",
+        "gt_raw": "0-903-7",
+        "gt_norm": "0-903-7",
+        "pred_raw": "903-7",
+        "iou": 0.4907,
+        "ocr_at_gt_box": [
+          "Invoice No.._0-903-7"
+        ]
+      },
+      {
+        "doc_id": "fjmp0115",
+        "field": "invoice_date",
+        "raw_type": "false_negative_missed",
+        "gt_raw": "October 8, 1986",
+        "gt_norm": "1986-10-08",
+        "pred_raw": null,
+        "iou": 0.0,
+        "ocr_at_gt_box": [
+          "October 8, 1986"
+        ]
+      },
+      {
+        "doc_id": "fmcw0012",
+        "field": "invoice_number",
+        "raw_type": "false_negative_missed",
+        "gt_raw": "CO-06",
+        "gt_norm": "CO-06",
+        "pred_raw": null,
+        "iou": 0.0,
+        "ocr_at_gt_box": [
+          "INVOICE NO.:  CO - 06"
+        ]
+      },
+      {
+        "doc_id": "fmnp0115",
+        "field": "invoice_date",
+        "raw_type": "false_negative_missed",
+        "gt_raw": "November 5, 1984",
+        "gt_norm": "1984-11-05",
+        "pred_raw": null,
+        "iou": 0.0,
+        "ocr_at_gt_box": [
+          "November 5, 1984"
+        ]
+      },
+      {
+        "doc_id": "fqwm0045",
+        "field": "invoice_number",
+        "raw_type": "false_negative_missed",
+        "gt_raw": "22981",
+        "gt_norm": "22981",
+        "pred_raw": null,
+        "iou": 0.0,
+        "ocr_at_gt_box": [
+          "INV0ICE N0.: 22981"
+        ]
+      }
+    ],
+    "ocr_misread": [
+      {
+        "doc_id": "grxj0110",
+        "field": "invoice_date",
+        "raw_type": "false_negative_missed",
+        "gt_raw": "2/6/87",
+        "gt_norm": "1987-02-06",
+        "pred_raw": null,
+        "iou": 0.0,
+        "ocr_at_gt_box": [
+          "2/6187"
+        ]
+      },
+      {
+        "doc_id": "gspv0105",
+        "field": "invoice_number",
+        "raw_type": "box_ok_bad_value",
+        "gt_raw": "00885",
+        "gt_norm": "00885",
+        "pred_raw": "58800",
+        "iou": 0.8326,
+        "ocr_at_gt_box": [
+          "58800"
+        ]
+      },
+      {
+        "doc_id": "gxgm0045",
+        "field": "invoice_number",
+        "raw_type": "box_ok_bad_value",
+        "gt_raw": "81966",
+        "gt_norm": "81966",
+        "pred_raw": "99618",
+        "iou": 0.9228,
+        "ocr_at_gt_box": [
+          "99618"
+        ]
+      },
+      {
+        "doc_id": "gxlh0027",
+        "field": "total_amount",
+        "raw_type": "false_negative_missed",
+        "gt_raw": "1905.88",
+        "gt_norm": "1905.88",
+        "pred_raw": null,
+        "iou": 0.0,
+        "ocr_at_gt_box": [
+          "1905,88"
+        ]
+      },
+      {
+        "doc_id": "hjfp0094",
+        "field": "invoice_date",
+        "raw_type": "false_negative_missed",
+        "gt_raw": "JAN04/00",
+        "gt_norm": "2000-01-04",
+        "pred_raw": null,
+        "iou": 0.0,
+        "ocr_at_gt_box": [
+          "INVOICE DATE JANO4/00"
+        ]
+      },
+      {
+        "doc_id": "hqpg0039",
+        "field": "invoice_number",
+        "raw_type": "box_ok_bad_value",
+        "gt_raw": "10075-4083",
+        "gt_norm": "10075-4083",
+        "pred_raw": "10675-4683",
+        "iou": 0.6867,
+        "ocr_at_gt_box": [
+          "10675-4683"
+        ]
+      }
+    ],
+    "ocr_missed_region": [
+      {
+        "doc_id": "lzph0118",
+        "field": "invoice_date",
+        "raw_type": "false_negative_missed",
+        "gt_raw": "4/23/93",
+        "gt_norm": "1993-04-23",
+        "pred_raw": null,
+        "iou": 0.0,
+        "ocr_at_gt_box": []
+      }
+    ]
+  }
+}

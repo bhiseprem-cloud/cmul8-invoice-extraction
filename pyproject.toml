@@ -10,9 +10,13 @@ requires-python = ">=3.11"
 dependencies = [
     "imagehash>=5.0.3",
     "jsonschema>=4.26.0",
+    "jupytext>=1.19.8",
+    "numpy>=2.4.6",
     "pillow>=13.0.0",
     "pydantic>=2.14.4",
     "pypdfium2>=5.16.0",
+    "python-dateutil>=4.0.0",
+    "rapidocr-onnxruntime>=1.4.4",
     "requests>=2.34.2",
     "tqdm>=4.70.2",
 ]

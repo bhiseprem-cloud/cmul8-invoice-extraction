@@ -1,0 +1,149 @@
+{
+  "split": "dev",
+  "run_dir": "artifacts\\dev\\baseline",
+  "docs_evaluated": 200,
+  "iou_threshold": 0.5,
+  "manifest_sha256": "f6052dd6ed5161a6260ee93bb927115efa8f3daee769d1b9fe3a7bd08fb7b205",
+  "git_commit": "0b609cff5a782551f7c65bbb3b8fea7fc82f7a4a",
+  "run_meta": {
+    "split": "dev",
+    "limit": null,
+    "workers": 4,
+    "docs_processed": 200,
+    "pages_processed": 291,
+    "failed_docs": 0,
+    "total_proposals": 671,
+    "model_version": "rapidocr_ppocrv4_rules_v1",
+    "render_dpi": 200,
+    "used_ocr_cache": true,
+    "runtime_seconds": 2616.16,
+    "sec_per_doc": 13.081,
+    "manifest_sha256": "f6052dd6ed5161a6260ee93bb927115efa8f3daee769d1b9fe3a7bd08fb7b205",
+    "git_commit": "0b609cff5a782551f7c65bbb3b8fea7fc82f7a4a"
+  },
+  "value_only": {
+    "per_field": {
+      "invoice_number": {
+        "tp": 100,
+        "fp": 30,
+        "fn": 93,
+        "precision": 0.7692,
+        "recall": 0.5181,
+        "f1": 0.6192,
+        "tn": 5
+      },
+      "invoice_date": {
+        "tp": 132,
+        "fp": 25,
+        "fn": 64,
+        "precision": 0.8408,
+        "recall": 0.6735,
+        "f1": 0.7479,
+        "tn": 3
+      },
+      "due_date": {
+        "tp": 13,
+        "fp": 1,
+        "fn": 17,
+        "precision": 0.9286,
+        "recall": 0.4333,
+        "f1": 0.5909,
+        "tn": 169
+      },
+      "total_amount": {
+        "tp": 60,
+        "fp": 37,
+        "fn": 58,
+        "precision": 0.6186,
+        "recall": 0.5085,
+        "f1": 0.5581,
+        "tn": 52
+      },
+      "total_tax": {
+        "tp": 29,
+        "fp": 27,
+        "fn": 21,
+        "precision": 0.5179,
+        "recall": 0.58,
+        "f1": 0.5472,
+        "tn": 136
+      }
+    },
+    "micro": {
+      "tp": 334,
+      "fp": 120,
+      "fn": 253,
+      "precision": 0.7357,
+      "recall": 0.569,
+      "f1": 0.6417
+    },
+    "macro": {
+      "precision": 0.735,
+      "recall": 0.5427,
+      "f1": 0.6127
+    }
+  },
+  "joint_value_and_location": {
+    "per_field": {
+      "invoice_number": {
+        "tp": 89,
+        "fp": 41,
+        "fn": 104,
+        "precision": 0.6846,
+        "recall": 0.4611,
+        "f1": 0.5511,
+        "tn": 5
+      },
+      "invoice_date": {
+        "tp": 125,
+        "fp": 32,
+        "fn": 71,
+        "precision": 0.7962,
+        "recall": 0.6378,
+        "f1": 0.7082,
+        "tn": 3
+      },
+      "due_date": {
+        "tp": 12,
+        "fp": 2,
+        "fn": 18,
+        "precision": 0.8571,
+        "recall": 0.4,
+        "f1": 0.5455,
+        "tn": 169
+      },
+      "total_amount": {
+        "tp": 53,
+        "fp": 44,
+        "fn": 65,
+        "precision": 0.5464,
+        "recall": 0.4492,
+        "f1": 0.493,
+        "tn": 52
+      },
+      "total_tax": {
+        "tp": 25,
+        "fp": 31,
+        "fn": 25,
+        "precision": 0.4464,
+        "recall": 0.5,
+        "f1": 0.4717,
+        "tn": 136
+      }
+    },
+    "micro": {
+      "tp": 304,
+      "fp": 150,
+      "fn": 283,
+      "precision": 0.6696,
+      "recall": 0.5179,
+      "f1": 0.5841
+    },
+    "macro": {
+      "precision": 0.6661,
+      "recall": 0.4896,
+      "f1": 0.5539
+    }
+  },
+  "total_disagreements": 331
+}

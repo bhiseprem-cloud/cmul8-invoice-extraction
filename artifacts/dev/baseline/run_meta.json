@@ -1,0 +1,16 @@
+{
+  "split": "dev",
+  "limit": null,
+  "workers": 4,
+  "docs_processed": 200,
+  "pages_processed": 291,
+  "failed_docs": 0,
+  "total_proposals": 671,
+  "model_version": "rapidocr_ppocrv4_rules_v1",
+  "render_dpi": 200,
+  "used_ocr_cache": true,
+  "runtime_seconds": 2616.16,
+  "sec_per_doc": 13.081,
+  "manifest_sha256": "f6052dd6ed5161a6260ee93bb927115efa8f3daee769d1b9fe3a7bd08fb7b205",
+  "git_commit": "0b609cff5a782551f7c65bbb3b8fea7fc82f7a4a"
+}

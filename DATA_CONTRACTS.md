@@ -29,6 +29,15 @@ Assigns all 350 labeled INV-CDIP documents to exactly one split without inspecti
   - `total_tax` (`string | null`)
 - **Failed Documents:** Retained in the JSONL file with all field values set to `null` and a non-empty `error` message describing the failure.
 
+### Canonical-to-INV-CDIP Ground-Truth Label Mapping
+| Canonical Schema Field | INV-CDIP Annotation Label | Dev Presence (N=200) |
+| :--- | :--- | :--- |
+| `invoice_number` | `Invoice_number` | 193/200 (96.5%) |
+| `invoice_date` | `Invoice_date` | 196/200 (98.0%) |
+| `due_date` | `due_date` | 30/200 (15.0%) |
+| `total_amount` | `total_amount` | 118/200 (59.0%) |
+| `total_tax` | `total_tax_amount` | 50/200 (25.0%) |
+
 ### Value Formatting & Multi-Page Resolution Rules
 - **Dates (`invoice_date`, `due_date`):** Normalized to ISO-8601 `YYYY-MM-DD` (when day/month/year are parseable).
 - **Monetary Amounts (`total_amount`, `total_tax`):** Numeric strings with two decimal places and no currency symbols or thousands separators (e.g., `"1234.50"`).
@@ -59,7 +68,7 @@ Assigns all 350 labeled INV-CDIP documents to exactly one split without inspecti
   - `y = (y1 / H) * 100`
   - `width = ((x2 - x1) / W) * 100`
   - `height = ((y2 - y1) / H) * 100`
-- **To Reference (INV-CDIP Ground Truth) Coordinates:** Reference annotations store `[xmin, ymin, xmax, ymax]` at 200 DPI page-1 render scale. When rendered at a different DPI, boxes are rescaled linearly by `(ref_width / W, ref_height / H)` before computing IoU.
+- **To Reference (INV-CDIP Ground Truth) Coordinates:** Reference annotations include `image_dims` (`[H, W, C]`, matching 200 DPI page-1 renders pixel-for-pixel, e.g., `ffcy0002` = `1600×2100`) and store `[xmin, ymin, xmax, ymax]`. Before computing IoU in `src/evaluate.py`, predicted pixel boxes are rescaled linearly by `(gt_width / page_width, gt_height / page_height)`.
 
 ---
 
@@ -107,4 +116,14 @@ uv run python -m src.validate artifacts/dev/baseline/proposals.jsonl schemas/gro
 
 ## 7. Real Examples
 
-*(To be populated on Days 2–3 with real records from your dev extractions, grounded proposals, Label Studio import/export, and review change log.)*
+### Extraction Record (`artifacts/dev/baseline/extractions.jsonl`, line 1)
+```json
+{"id": "ffcy0002", "filename": "ffcy0002.pdf", "fileurl": "[https://ucsf-idl-dataset.s3.us-east-1.amazonaws.com/f/f/c/y/ffcy0002/ffcy0002.pdf](https://ucsf-idl-dataset.s3.us-east-1.amazonaws.com/f/f/c/y/ffcy0002/ffcy0002.pdf)", "fields": {"invoice_number": "17795", "invoice_date": "1988-12-16", "due_date": null, "total_amount": null, "total_tax": null}}
+```
+
+### Grounded Proposal (`artifacts/dev/baseline/proposals.jsonl`, line 1)
+```json
+{"proposal_id": "ffcy0002_p1_invoice_number_1", "doc_id": "ffcy0002", "field": "invoice_number", "value": "17795", "page": 1, "box": [1237.5, 268.9, 1317.7, 301.7], "page_width": 1600, "page_height": 2100, "confidence": 0.9768, "model_version": "rapidocr_ppocrv4_rules_v1"}
+```
+
+*(Label Studio import, reviewed export, and review change-log examples will be appended on Day 3.)*
