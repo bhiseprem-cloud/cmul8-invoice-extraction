@@ -1,0 +1,38 @@
+{
+  "reviewed_tasks": 18,
+  "total_change_records": 62,
+  "action_counts": {
+    "corrected": 12,
+    "rejected": 3,
+    "added": 10,
+    "accepted": 37
+  },
+  "by_field": {
+    "due_date": {
+      "rejected": 1,
+      "accepted": 4,
+      "added": 1
+    },
+    "invoice_date": {
+      "corrected": 4,
+      "added": 3,
+      "accepted": 10
+    },
+    "invoice_number": {
+      "added": 3,
+      "accepted": 12,
+      "corrected": 3
+    },
+    "total_amount": {
+      "rejected": 2,
+      "corrected": 3,
+      "accepted": 7,
+      "added": 1
+    },
+    "total_tax": {
+      "added": 2,
+      "accepted": 4,
+      "corrected": 2
+    }
+  }
+}

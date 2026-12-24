@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ReviewChangeRecord",
+  "type": "object",
+  "required": ["task_id", "doc_id", "page", "field", "proposal_id", "action", "before", "after"],
+  "properties": {
+    "task_id": { "type": "integer" },
+    "doc_id": { "type": "string", "minLength": 1 },
+    "page": { "type": "integer", "minimum": 1 },
+    "field": {
+      "type": "string",
+      "enum": ["invoice_number", "invoice_date", "due_date", "total_amount", "total_tax"]
+    },
+    "proposal_id": { "type": ["string", "null"] },
+    "action": {
+      "type": "string",
+      "enum": ["accepted", "corrected", "rejected", "added"]
+    },
+    "before": {
+      "type": ["object", "null"],
+      "required": ["value", "box"],
+      "properties": {
+        "value": { "type": "string" },
+        "box": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      }
+    },
+    "after": {
+      "type": ["object", "null"],
+      "required": ["value", "box"],
+      "properties": {
+        "value": { "type": "string" },
+        "box": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      }
+    },
+    "iou_before_after": { "type": ["number", "null"] },
+    "updated_at": { "type": ["string", "null"] }
+  },
+  "additionalProperties": false
+}

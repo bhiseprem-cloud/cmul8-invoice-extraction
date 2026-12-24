@@ -1,0 +1,22 @@
+<View>
+  <Header value="Invoice Grounded Field Review (Doc: $doc_id | Page: $page)"/>
+  <Image name="image" value="$image" zoom="true" zoomControl="true" rotateControl="false"/>
+  <RectangleLabels name="label" toName="image" strokeWidth="2">
+    <Label value="invoice_number" background="#E63946"/>
+    <Label value="invoice_date" background="#457B9D"/>
+    <Label value="due_date" background="#2A9D8F"/>
+    <Label value="total_amount" background="#F4A261"/>
+    <Label value="total_tax" background="#8E44AD"/>
+  </RectangleLabels>
+  <TextArea
+    name="transcription"
+    toName="image"
+    editable="true"
+    perRegion="true"
+    required="false"
+    maxSubmissions="1"
+    rows="1"
+    placeholder="Extracted normalized value"
+    displayMode="region-list"
+  />
+</View>

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LabelStudioReviewedExport",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "data", "annotations"],
+    "properties": {
+      "id": { "type": "integer" },
+      "data": {
+        "type": "object",
+        "required": ["doc_id", "page", "page_width", "page_height"],
+        "properties": {
+          "doc_id": { "type": "string" },
+          "page": { "type": "integer", "minimum": 1 },
+          "page_width": { "type": "integer", "minimum": 1 },
+          "page_height": { "type": "integer", "minimum": 1 }
+        }
+      },
+      "annotations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["id", "result"],
+          "properties": {
+            "id": { "type": "integer" },
+            "result": { "type": "array" }
+          }
+        }
+      }
+    }
+  }
+}

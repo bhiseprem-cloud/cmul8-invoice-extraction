@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LabelStudioImportTasks",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["data", "predictions"],
+    "properties": {
+      "data": {
+        "type": "object",
+        "required": ["image", "doc_id", "page", "page_width", "page_height", "selection_reason"],
+        "properties": {
+          "image": { "type": "string", "minLength": 1 },
+          "doc_id": { "type": "string", "minLength": 1 },
+          "page": { "type": "integer", "minimum": 1 },
+          "page_width": { "type": "integer", "minimum": 1 },
+          "page_height": { "type": "integer", "minimum": 1 },
+          "selection_reason": { "type": "string" }
+        }
+      },
+      "predictions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["model_version", "result"],
+          "properties": {
+            "model_version": { "type": "string" },
+            "score": { "type": ["number", "null"] },
+            "result": { "type": "array" }
+          }
+        }
+      }
+    }
+  }
+}

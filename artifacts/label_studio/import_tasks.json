@@ -1,0 +1,2302 @@
+[
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/lqlh0050_p1.png",
+      "doc_id": "lqlh0050",
+      "page": 1,
+      "page_width": 2485,
+      "page_height": 3218,
+      "selection_reason": "missing_core_field"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.8734,
+        "result": [
+          {
+            "id": "lqlh0050_p1_invoice_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2485,
+            "original_height": 3218,
+            "image_rotation": 0,
+            "value": {
+              "x": 62.2414,
+              "y": 16.734,
+              "width": 6.3783,
+              "height": 1.1591,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "lqlh0050_p1_invoice_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2485,
+            "original_height": 3218,
+            "image_rotation": 0,
+            "value": {
+              "x": 62.2414,
+              "y": 16.734,
+              "width": 6.3783,
+              "height": 1.1591,
+              "rotation": 0,
+              "text": [
+                "1985-05-10"
+              ]
+            }
+          },
+          {
+            "id": "lqlh0050_p1_due_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2485,
+            "original_height": 3218,
+            "image_rotation": 0,
+            "value": {
+              "x": 62.2414,
+              "y": 16.734,
+              "width": 6.3783,
+              "height": 1.1591,
+              "rotation": 0,
+              "rectanglelabels": [
+                "due_date"
+              ]
+            }
+          },
+          {
+            "id": "lqlh0050_p1_due_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2485,
+            "original_height": 3218,
+            "image_rotation": 0,
+            "value": {
+              "x": 62.2414,
+              "y": 16.734,
+              "width": 6.3783,
+              "height": 1.1591,
+              "rotation": 0,
+              "text": [
+                "1985-05-10"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/mjpy0094_p1.png",
+      "doc_id": "mjpy0094",
+      "page": 1,
+      "page_width": 1692,
+      "page_height": 2245,
+      "selection_reason": "missing_core_field"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.99,
+        "result": [
+          {
+            "id": "mjpy0094_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 87.2991,
+              "y": 29.7372,
+              "width": 4.8522,
+              "height": 1.5635,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "mjpy0094_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 87.2991,
+              "y": 29.7372,
+              "width": 4.8522,
+              "height": 1.5635,
+              "rotation": 0,
+              "text": [
+                "67089"
+              ]
+            }
+          },
+          {
+            "id": "mjpy0094_p1_total_amount_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 84.6395,
+              "y": 57.51,
+              "width": 6.5189,
+              "height": 1.412,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "mjpy0094_p1_total_amount_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "image_rotation": 0,
+            "value": {
+              "x": 84.6395,
+              "y": 57.51,
+              "width": 6.5189,
+              "height": 1.412,
+              "rotation": 0,
+              "text": [
+                "5500.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/mjpy0094_p2.png",
+      "doc_id": "mjpy0094",
+      "page": 2,
+      "page_width": 2337,
+      "page_height": 1762,
+      "selection_reason": "missing_core_field"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.8415,
+        "result": [
+          {
+            "id": "mjpy0094_p2_invoice_number_2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2337,
+            "original_height": 1762,
+            "image_rotation": 0,
+            "value": {
+              "x": 56.4527,
+              "y": 9.7049,
+              "width": 2.7214,
+              "height": 1.4642,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "mjpy0094_p2_invoice_number_2",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2337,
+            "original_height": 1762,
+            "image_rotation": 0,
+            "value": {
+              "x": 56.4527,
+              "y": 9.7049,
+              "width": 2.7214,
+              "height": 1.4642,
+              "rotation": 0,
+              "text": [
+                "67089"
+              ]
+            }
+          },
+          {
+            "id": "mjpy0094_p2_total_amount_2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2337,
+            "original_height": 1762,
+            "image_rotation": 0,
+            "value": {
+              "x": 39.0629,
+              "y": 27.7923,
+              "width": 4.433,
+              "height": 1.5948,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "mjpy0094_p2_total_amount_2",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2337,
+            "original_height": 1762,
+            "image_rotation": 0,
+            "value": {
+              "x": 39.0629,
+              "y": 27.7923,
+              "width": 4.433,
+              "height": 1.5948,
+              "rotation": 0,
+              "text": [
+                "5500.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/lzph0118_p1.png",
+      "doc_id": "lzph0118",
+      "page": 1,
+      "page_width": 1706,
+      "page_height": 2173,
+      "selection_reason": "missing_core_field"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.967,
+        "result": [
+          {
+            "id": "lzph0118_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2173,
+            "image_rotation": 0,
+            "value": {
+              "x": 79.0797,
+              "y": 15.1726,
+              "width": 6.3775,
+              "height": 1.2103,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "lzph0118_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2173,
+            "image_rotation": 0,
+            "value": {
+              "x": 79.0797,
+              "y": 15.1726,
+              "width": 6.3775,
+              "height": 1.2103,
+              "rotation": 0,
+              "text": [
+                "942471"
+              ]
+            }
+          },
+          {
+            "id": "lzph0118_p1_due_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2173,
+            "image_rotation": 0,
+            "value": {
+              "x": 81.3775,
+              "y": 12.5495,
+              "width": 7.5909,
+              "height": 1.2103,
+              "rotation": 0,
+              "rectanglelabels": [
+                "due_date"
+              ]
+            }
+          },
+          {
+            "id": "lzph0118_p1_due_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2173,
+            "image_rotation": 0,
+            "value": {
+              "x": 81.3775,
+              "y": 12.5495,
+              "width": 7.5909,
+              "height": 1.2103,
+              "rotation": 0,
+              "text": [
+                "1993-05-03"
+              ]
+            }
+          },
+          {
+            "id": "lzph0118_p1_total_amount_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2173,
+            "image_rotation": 0,
+            "value": {
+              "x": 90.1758,
+              "y": 47.9844,
+              "width": 6.8933,
+              "height": 1.4128,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "lzph0118_p1_total_amount_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2173,
+            "image_rotation": 0,
+            "value": {
+              "x": 90.1758,
+              "y": 47.9844,
+              "width": 6.8933,
+              "height": 1.4128,
+              "rotation": 0,
+              "text": [
+                "541.25"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/tjcv0027_p1.png",
+      "doc_id": "tjcv0027",
+      "page": 1,
+      "page_width": 2516,
+      "page_height": 3281,
+      "selection_reason": "missing_core_field"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.9597,
+        "result": [
+          {
+            "id": "tjcv0027_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2516,
+            "original_height": 3281,
+            "image_rotation": 0,
+            "value": {
+              "x": 81.1208,
+              "y": 16.0286,
+              "width": 4.2965,
+              "height": 1.0088,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "tjcv0027_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2516,
+            "original_height": 3281,
+            "image_rotation": 0,
+            "value": {
+              "x": 81.1208,
+              "y": 16.0286,
+              "width": 4.2965,
+              "height": 1.0088,
+              "rotation": 0,
+              "text": [
+                "052517"
+              ]
+            }
+          },
+          {
+            "id": "tjcv0027_p1_total_amount_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2516,
+            "original_height": 3281,
+            "image_rotation": 0,
+            "value": {
+              "x": 91.5382,
+              "y": 80.2408,
+              "width": 3.5771,
+              "height": 1.1094,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "tjcv0027_p1_total_amount_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2516,
+            "original_height": 3281,
+            "image_rotation": 0,
+            "value": {
+              "x": 91.5382,
+              "y": 80.2408,
+              "width": 3.5771,
+              "height": 1.1094,
+              "rotation": 0,
+              "text": [
+                "33.73"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/mpfm0044_p1.png",
+      "doc_id": "mpfm0044",
+      "page": 1,
+      "page_width": 1653,
+      "page_height": 2142,
+      "selection_reason": "missing_core_field"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.9771,
+        "result": [
+          {
+            "id": "mpfm0044_p1_invoice_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1653,
+            "original_height": 2142,
+            "image_rotation": 0,
+            "value": {
+              "x": 68.9111,
+              "y": 15.1727,
+              "width": 9.4737,
+              "height": 1.4613,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "mpfm0044_p1_invoice_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1653,
+            "original_height": 2142,
+            "image_rotation": 0,
+            "value": {
+              "x": 68.9111,
+              "y": 15.1727,
+              "width": 9.4737,
+              "height": 1.4613,
+              "rotation": 0,
+              "text": [
+                "1989-09-24"
+              ]
+            }
+          },
+          {
+            "id": "mpfm0044_p1_due_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1653,
+            "original_height": 2142,
+            "image_rotation": 0,
+            "value": {
+              "x": 20.3872,
+              "y": 34.6779,
+              "width": 9.758,
+              "height": 1.4099,
+              "rotation": 0,
+              "rectanglelabels": [
+                "due_date"
+              ]
+            }
+          },
+          {
+            "id": "mpfm0044_p1_due_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1653,
+            "original_height": 2142,
+            "image_rotation": 0,
+            "value": {
+              "x": 20.3872,
+              "y": 34.6779,
+              "width": 9.758,
+              "height": 1.4099,
+              "rotation": 0,
+              "text": [
+                "1989-10-14"
+              ]
+            }
+          },
+          {
+            "id": "mpfm0044_p1_total_amount_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1653,
+            "original_height": 2142,
+            "image_rotation": 0,
+            "value": {
+              "x": 88.6691,
+              "y": 41.8861,
+              "width": 7.0962,
+              "height": 1.4099,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "mpfm0044_p1_total_amount_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1653,
+            "original_height": 2142,
+            "image_rotation": 0,
+            "value": {
+              "x": 88.6691,
+              "y": 41.8861,
+              "width": 7.0962,
+              "height": 1.4099,
+              "rotation": 0,
+              "text": [
+                "870.60"
+              ]
+            }
+          },
+          {
+            "id": "mpfm0044_p1_total_tax_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1653,
+            "original_height": 2142,
+            "image_rotation": 0,
+            "value": {
+              "x": 89.8427,
+              "y": 50.8077,
+              "width": 5.9891,
+              "height": 1.5126,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "mpfm0044_p1_total_tax_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1653,
+            "original_height": 2142,
+            "image_rotation": 0,
+            "value": {
+              "x": 89.8427,
+              "y": 50.8077,
+              "width": 5.9891,
+              "height": 1.5126,
+              "rotation": 0,
+              "text": [
+                "52.24"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/fqwm0045_p1.png",
+      "doc_id": "fqwm0045",
+      "page": 1,
+      "page_width": 2496,
+      "page_height": 3225,
+      "selection_reason": "low_confidence_0.69"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.8882,
+        "result": [
+          {
+            "id": "fqwm0045_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2496,
+            "original_height": 3225,
+            "image_rotation": 0,
+            "value": {
+              "x": 59.5072,
+              "y": 18.6481,
+              "width": 15.2965,
+              "height": 1.6155,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "fqwm0045_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2496,
+            "original_height": 3225,
+            "image_rotation": 0,
+            "value": {
+              "x": 59.5072,
+              "y": 18.6481,
+              "width": 15.2965,
+              "height": 1.6155,
+              "rotation": 0,
+              "text": [
+                "0ICE N0.: 22981"
+              ]
+            }
+          },
+          {
+            "id": "fqwm0045_p1_invoice_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2496,
+            "original_height": 3225,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.6635,
+              "y": 20.3628,
+              "width": 7.3558,
+              "height": 1.4109,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "fqwm0045_p1_invoice_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2496,
+            "original_height": 3225,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.6635,
+              "y": 20.3628,
+              "width": 7.3558,
+              "height": 1.4109,
+              "rotation": 0,
+              "text": [
+                "1993-05-21"
+              ]
+            }
+          },
+          {
+            "id": "fqwm0045_p1_total_tax_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2496,
+            "original_height": 3225,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.7829,
+              "y": 82.3597,
+              "width": 4.9479,
+              "height": 1.7116,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "fqwm0045_p1_total_tax_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2496,
+            "original_height": 3225,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.7829,
+              "y": 82.3597,
+              "width": 4.9479,
+              "height": 1.7116,
+              "rotation": 0,
+              "text": [
+                "0.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/mlbd0006_p1.png",
+      "doc_id": "mlbd0006",
+      "page": 1,
+      "page_width": 1692,
+      "page_height": 2112,
+      "selection_reason": "low_confidence_0.72"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.9005,
+        "result": [
+          {
+            "id": "mlbd0006_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.4397,
+              "y": 10.6866,
+              "width": 11.3121,
+              "height": 1.6098,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "mlbd0006_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.4397,
+              "y": 10.6866,
+              "width": 11.3121,
+              "height": 1.6098,
+              "rotation": 0,
+              "text": [
+                "PR09011327"
+              ]
+            }
+          },
+          {
+            "id": "mlbd0006_p1_invoice_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.3747,
+              "y": 8.9205,
+              "width": 6.253,
+              "height": 1.411,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "mlbd0006_p1_invoice_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.3747,
+              "y": 8.9205,
+              "width": 6.253,
+              "height": 1.411,
+              "rotation": 0,
+              "text": [
+                "2001-09-27"
+              ]
+            }
+          },
+          {
+            "id": "mlbd0006_p1_total_amount_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.1277,
+              "y": 53.8826,
+              "width": 7.2459,
+              "height": 1.4583,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "mlbd0006_p1_total_amount_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.1277,
+              "y": 53.8826,
+              "width": 7.2459,
+              "height": 1.4583,
+              "rotation": 0,
+              "text": [
+                "7464.44"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/hngg0037_p1.png",
+      "doc_id": "hngg0037",
+      "page": 1,
+      "page_width": 2484,
+      "page_height": 3217,
+      "selection_reason": "low_confidence_0.74"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.9064,
+        "result": [
+          {
+            "id": "hngg0037_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2484,
+            "original_height": 3217,
+            "image_rotation": 0,
+            "value": {
+              "x": 79.5572,
+              "y": 14.3643,
+              "width": 6.4452,
+              "height": 1.2092,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "hngg0037_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2484,
+            "original_height": 3217,
+            "image_rotation": 0,
+            "value": {
+              "x": 79.5572,
+              "y": 14.3643,
+              "width": 6.4452,
+              "height": 1.2092,
+              "rotation": 0,
+              "text": [
+                "G081119G"
+              ]
+            }
+          },
+          {
+            "id": "hngg0037_p1_invoice_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2484,
+            "original_height": 3217,
+            "image_rotation": 0,
+            "value": {
+              "x": 79.4928,
+              "y": 11.8433,
+              "width": 6.5097,
+              "height": 1.3615,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "hngg0037_p1_invoice_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2484,
+            "original_height": 3217,
+            "image_rotation": 0,
+            "value": {
+              "x": 79.4928,
+              "y": 11.8433,
+              "width": 6.5097,
+              "height": 1.3615,
+              "rotation": 0,
+              "text": [
+                "1991-05-22"
+              ]
+            }
+          },
+          {
+            "id": "hngg0037_p1_total_amount_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2484,
+            "original_height": 3217,
+            "image_rotation": 0,
+            "value": {
+              "x": 91.4694,
+              "y": 36.4408,
+              "width": 4.2351,
+              "height": 1.262,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "hngg0037_p1_total_amount_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2484,
+            "original_height": 3217,
+            "image_rotation": 0,
+            "value": {
+              "x": 91.4694,
+              "y": 36.4408,
+              "width": 4.2351,
+              "height": 1.262,
+              "rotation": 0,
+              "text": [
+                "47.50"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/lswj0034_p1.png",
+      "doc_id": "lswj0034",
+      "page": 1,
+      "page_width": 2499,
+      "page_height": 3228,
+      "selection_reason": "low_confidence_0.75"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.9116,
+        "result": [
+          {
+            "id": "lswj0034_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2499,
+            "original_height": 3228,
+            "image_rotation": 0,
+            "value": {
+              "x": 87.567,
+              "y": 30.6444,
+              "width": 9.2437,
+              "height": 1.3631,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "lswj0034_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2499,
+            "original_height": 3228,
+            "image_rotation": 0,
+            "value": {
+              "x": 87.567,
+              "y": 30.6444,
+              "width": 9.2437,
+              "height": 1.3631,
+              "rotation": 0,
+              "text": [
+                "04744636"
+              ]
+            }
+          },
+          {
+            "id": "lswj0034_p1_invoice_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2499,
+            "original_height": 3228,
+            "image_rotation": 0,
+            "value": {
+              "x": 75.9784,
+              "y": 30.5452,
+              "width": 8.5274,
+              "height": 1.5118,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "lswj0034_p1_invoice_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2499,
+            "original_height": 3228,
+            "image_rotation": 0,
+            "value": {
+              "x": 75.9784,
+              "y": 30.5452,
+              "width": 8.5274,
+              "height": 1.5118,
+              "rotation": 0,
+              "text": [
+                "1988-04-21"
+              ]
+            }
+          },
+          {
+            "id": "lswj0034_p1_total_amount_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2499,
+            "original_height": 3228,
+            "image_rotation": 0,
+            "value": {
+              "x": 90.5602,
+              "y": 75.2509,
+              "width": 6.4466,
+              "height": 1.6636,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "lswj0034_p1_total_amount_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2499,
+            "original_height": 3228,
+            "image_rotation": 0,
+            "value": {
+              "x": 90.5602,
+              "y": 75.2509,
+              "width": 6.4466,
+              "height": 1.6636,
+              "rotation": 0,
+              "text": [
+                "93.92"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/smmk0117_p1.png",
+      "doc_id": "smmk0117",
+      "page": 1,
+      "page_width": 1706,
+      "page_height": 2228,
+      "selection_reason": "low_confidence_0.76"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.8726,
+        "result": [
+          {
+            "id": "smmk0117_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2228,
+            "image_rotation": 0,
+            "value": {
+              "x": 40.3634,
+              "y": 30.947,
+              "width": 6.7702,
+              "height": 1.36,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "smmk0117_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2228,
+            "image_rotation": 0,
+            "value": {
+              "x": 40.3634,
+              "y": 30.947,
+              "width": 6.7702,
+              "height": 1.36,
+              "rotation": 0,
+              "text": [
+                "330589"
+              ]
+            }
+          },
+          {
+            "id": "smmk0117_p1_invoice_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2228,
+            "image_rotation": 0,
+            "value": {
+              "x": 24.0211,
+              "y": 30.9964,
+              "width": 8.7925,
+              "height": 1.2118,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "smmk0117_p1_invoice_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2228,
+            "image_rotation": 0,
+            "value": {
+              "x": 24.0211,
+              "y": 30.9964,
+              "width": 8.7925,
+              "height": 1.2118,
+              "rotation": 0,
+              "text": [
+                "1991-03-14"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/gtmk0035_p1.png",
+      "doc_id": "gtmk0035",
+      "page": 1,
+      "page_width": 1690,
+      "page_height": 2188,
+      "selection_reason": "multi_page_3p"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.8694,
+        "result": [
+          {
+            "id": "gtmk0035_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1690,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 87.6331,
+              "y": 96.9744,
+              "width": 10.9349,
+              "height": 1.5128,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1690,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 87.6331,
+              "y": 96.9744,
+              "width": 10.9349,
+              "height": 1.5128,
+              "rotation": 0,
+              "text": [
+                "TI15361600"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p1_invoice_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1690,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 73.0473,
+              "y": 13.1033,
+              "width": 6.2485,
+              "height": 1.4122,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p1_invoice_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1690,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 73.0473,
+              "y": 13.1033,
+              "width": 6.2485,
+              "height": 1.4122,
+              "rotation": 0,
+              "text": [
+                "1997-12-12"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p1_due_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1690,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 39.6509,
+              "y": 36.8967,
+              "width": 5.4675,
+              "height": 1.4077,
+              "rotation": 0,
+              "rectanglelabels": [
+                "due_date"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p1_due_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1690,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 39.6509,
+              "y": 36.8967,
+              "width": 5.4675,
+              "height": 1.4077,
+              "rotation": 0,
+              "text": [
+                "1998-01-11"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p1_total_amount_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1690,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.5444,
+              "y": 81.0466,
+              "width": 5.7988,
+              "height": 1.4122,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p1_total_amount_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1690,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.5444,
+              "y": 81.0466,
+              "width": 5.7988,
+              "height": 1.4122,
+              "rotation": 0,
+              "text": [
+                "477.99"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p1_total_tax_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1690,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.9112,
+              "y": 43.2952,
+              "width": 4.3018,
+              "height": 1.4122,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p1_total_tax_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1690,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.9112,
+              "y": 43.2952,
+              "width": 4.3018,
+              "height": 1.4122,
+              "rotation": 0,
+              "text": [
+                "22.76"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/gtmk0035_p2.png",
+      "doc_id": "gtmk0035",
+      "page": 2,
+      "page_width": 1689,
+      "page_height": 2188,
+      "selection_reason": "multi_page_3p"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.7145,
+        "result": [
+          {
+            "id": "gtmk0035_p2_invoice_date_2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1689,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 73.0491,
+              "y": 13.3044,
+              "width": 6.1812,
+              "height": 1.362,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p2_invoice_date_2",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1689,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 73.0491,
+              "y": 13.3044,
+              "width": 6.1812,
+              "height": 1.362,
+              "rotation": 0,
+              "text": [
+                "1997-12-12"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p2_due_date_2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1689,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 39.6507,
+              "y": 37.1984,
+              "width": 5.4648,
+              "height": 1.362,
+              "rotation": 0,
+              "rectanglelabels": [
+                "due_date"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p2_due_date_2",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1689,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 39.6507,
+              "y": 37.1984,
+              "width": 5.4648,
+              "height": 1.362,
+              "rotation": 0,
+              "text": [
+                "1998-01-11"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p2_total_amount_2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1689,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.3523,
+              "y": 81.4534,
+              "width": 5.7963,
+              "height": 1.4077,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p2_total_amount_2",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1689,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.3523,
+              "y": 81.4534,
+              "width": 5.7963,
+              "height": 1.4077,
+              "rotation": 0,
+              "text": [
+                "477.99"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p2_total_tax_2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1689,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.8502,
+              "y": 43.5969,
+              "width": 4.3635,
+              "height": 1.4625,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "gtmk0035_p2_total_tax_2",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1689,
+            "original_height": 2188,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.8502,
+              "y": 43.5969,
+              "width": 4.3635,
+              "height": 1.4625,
+              "rotation": 0,
+              "text": [
+                "22.76"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/thgp0041_p1.png",
+      "doc_id": "thgp0041",
+      "page": 1,
+      "page_width": 1653,
+      "page_height": 2142,
+      "selection_reason": "multi_page_4p"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.8375,
+        "result": [
+          {
+            "id": "thgp0041_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1653,
+            "original_height": 2142,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.369,
+              "y": 23.2353,
+              "width": 9.4071,
+              "height": 1.3119,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "thgp0041_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1653,
+            "original_height": 2142,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.369,
+              "y": 23.2353,
+              "width": 9.4071,
+              "height": 1.3119,
+              "rotation": 0,
+              "text": [
+                "7016483443"
+              ]
+            }
+          },
+          {
+            "id": "thgp0041_p1_invoice_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1653,
+            "original_height": 2142,
+            "image_rotation": 0,
+            "value": {
+              "x": 82.0871,
+              "y": 24.2951,
+              "width": 6.8482,
+              "height": 1.3585,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "thgp0041_p1_invoice_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1653,
+            "original_height": 2142,
+            "image_rotation": 0,
+            "value": {
+              "x": 82.0871,
+              "y": 24.2951,
+              "width": 6.8482,
+              "height": 1.3585,
+              "rotation": 0,
+              "text": [
+                "1985-09-08"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/rpmp0137_p1.png",
+      "doc_id": "rpmp0137",
+      "page": 1,
+      "page_width": 1600,
+      "page_height": 2100,
+      "selection_reason": "multi_page_2p"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.9239,
+        "result": [
+          {
+            "id": "rpmp0137_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.7188,
+              "y": 20.919,
+              "width": 4.2313,
+              "height": 1.6095,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.7188,
+              "y": 20.919,
+              "width": 4.2313,
+              "height": 1.6095,
+              "rotation": 0,
+              "text": [
+                "1020"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p1_invoice_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 70.7687,
+              "y": 22.9333,
+              "width": 6.0563,
+              "height": 1.5619,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p1_invoice_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 70.7687,
+              "y": 22.9333,
+              "width": 6.0563,
+              "height": 1.5619,
+              "rotation": 0,
+              "text": [
+                "1993-12-03"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p1_total_amount_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.9688,
+              "y": 82.4095,
+              "width": 7.8125,
+              "height": 1.5619,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p1_total_amount_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.9688,
+              "y": 82.4095,
+              "width": 7.8125,
+              "height": 1.5619,
+              "rotation": 0,
+              "text": [
+                "1350.00"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p1_total_tax_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.3063,
+              "y": 82.4095,
+              "width": 3.475,
+              "height": 1.5619,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p1_total_tax_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.3063,
+              "y": 82.4095,
+              "width": 3.475,
+              "height": 1.5619,
+              "rotation": 0,
+              "text": [
+                "0.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/rpmp0137_p2.png",
+      "doc_id": "rpmp0137",
+      "page": 2,
+      "page_width": 1600,
+      "page_height": 2100,
+      "selection_reason": "multi_page_2p"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.7853,
+        "result": [
+          {
+            "id": "rpmp0137_p2_invoice_number_2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 74.675,
+              "y": 20.4143,
+              "width": 4.3625,
+              "height": 1.6143,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p2_invoice_number_2",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 74.675,
+              "y": 20.4143,
+              "width": 4.3625,
+              "height": 1.6143,
+              "rotation": 0,
+              "text": [
+                "1020"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p2_invoice_date_2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.6562,
+              "y": 22.3286,
+              "width": 6.1875,
+              "height": 1.6619,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p2_invoice_date_2",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.6562,
+              "y": 22.3286,
+              "width": 6.1875,
+              "height": 1.6619,
+              "rotation": 0,
+              "text": [
+                "1993-12-03"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p2_total_amount_2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.4,
+              "y": 78.2762,
+              "width": 8.075,
+              "height": 1.8143,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p2_total_amount_2",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.4,
+              "y": 78.2762,
+              "width": 8.075,
+              "height": 1.8143,
+              "rotation": 0,
+              "text": [
+                "1350.00"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p2_total_tax_2",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 74.2125,
+              "y": 46.3714,
+              "width": 3.7188,
+              "height": 1.5619,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "rpmp0137_p2_total_tax_2",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 74.2125,
+              "y": 46.3714,
+              "width": 3.7188,
+              "height": 1.5619,
+              "rotation": 0,
+              "text": [
+                "0.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/zsdc0141_p1.png",
+      "doc_id": "zsdc0141",
+      "page": 1,
+      "page_width": 1600,
+      "page_height": 2100,
+      "selection_reason": "high_confidence_audit"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.99,
+        "result": [
+          {
+            "id": "zsdc0141_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.5,
+              "y": 12.8048,
+              "width": 4.8812,
+              "height": 1.4095,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "zsdc0141_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.5,
+              "y": 12.8048,
+              "width": 4.8812,
+              "height": 1.4095,
+              "rotation": 0,
+              "text": [
+                "17429"
+              ]
+            }
+          },
+          {
+            "id": "zsdc0141_p1_invoice_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.6937,
+              "y": 15.6238,
+              "width": 7.6188,
+              "height": 1.3619,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "zsdc0141_p1_invoice_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "image_rotation": 0,
+            "value": {
+              "x": 76.6937,
+              "y": 15.6238,
+              "width": 7.6188,
+              "height": 1.3619,
+              "rotation": 0,
+              "text": [
+                "1988-07-29"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=pages/zhvg0007_p1.png",
+      "doc_id": "zhvg0007",
+      "page": 1,
+      "page_width": 1692,
+      "page_height": 2112,
+      "selection_reason": "high_confidence_audit"
+    },
+    "predictions": [
+      {
+        "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+        "score": 0.99,
+        "result": [
+          {
+            "id": "zhvg0007_p1_invoice_number_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.2482,
+              "y": 8.1155,
+              "width": 6.5662,
+              "height": 1.5625,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "zhvg0007_p1_invoice_number_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.2482,
+              "y": 8.1155,
+              "width": 6.5662,
+              "height": 1.5625,
+              "rotation": 0,
+              "text": [
+                "95-2043"
+              ]
+            }
+          },
+          {
+            "id": "zhvg0007_p1_invoice_date_1",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.3723,
+              "y": 10.232,
+              "width": 6.8144,
+              "height": 1.5625,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "zhvg0007_p1_invoice_date_1",
+            "from_name": "transcription",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.3723,
+              "y": 10.232,
+              "width": 6.8144,
+              "height": 1.5625,
+              "rotation": 0,
+              "text": [
+                "1995-10-19"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

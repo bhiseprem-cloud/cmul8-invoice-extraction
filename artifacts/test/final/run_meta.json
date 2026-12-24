@@ -1,0 +1,17 @@
+{
+  "split": "test",
+  "limit": null,
+  "model": "qwen2.5:3b",
+  "model_version": "hybrid_rapidocr_qwen2.5_3b_v2",
+  "docs_processed": 150,
+  "pages_processed": 250,
+  "failed_docs": 0,
+  "total_proposals": 481,
+  "render_dpi": 200,
+  "used_ocr_cache": true,
+  "used_llm_cache": true,
+  "runtime_seconds": 991.77,
+  "sec_per_doc": 6.612,
+  "manifest_sha256": "f6052dd6ed5161a6260ee93bb927115efa8f3daee769d1b9fe3a7bd08fb7b205",
+  "git_commit": "f03a836c067bc2c015fd53589d4352fac3ecaa4b"
+}
